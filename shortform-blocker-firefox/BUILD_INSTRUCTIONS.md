@@ -31,9 +31,8 @@ This produces `shortform-blocker-built.xpi` in the source root.
     build.bat
 
 ## Build scripts provided
-- `build.sh` — bash (Linux/macOS/WSL). Installs web-ext if missing, lints, builds.
-- `build.bat` — Windows batch equivalent.
-- `build.py` — pure-Python fallback (no Node.js required).
+- `build.bat` — Windows batch. Installs web-ext if missing, lints, builds.
+- `build.py` — pure-Python fallback (no Node.js required; works on Linux/macOS/Windows).
 
 All three scripts reproduce the exact packaged extension from this source tree.
 
