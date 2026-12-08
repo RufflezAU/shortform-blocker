@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ShortForm Blocker",
   "short_name": "SFB",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Block every short-form feed \u00e2\u20ac\u201d YouTube Shorts, Facebook/Instagram Reels, TikTok, Snapchat Spotlight, Reddit short videos and more. Reclaim your nights.",
   "author": "ShortForm Blocker",
   "homepage_url": "https://github.com/RufflezAU/shortform-blocker",
