@@ -1,0 +1,204 @@
+{
+  "manifest_version": 3,
+  "name": "ShortForm Blocker",
+  "short_name": "SFB",
+  "version": "1.0.0",
+  "description": "Block every short-form feed \u00e2\u20ac\u201d YouTube Shorts, Facebook/Instagram Reels, TikTok, Snapchat Spotlight, Reddit short videos and more. Reclaim your nights.",
+  "author": "ShortForm Blocker",
+  "homepage_url": "https://github.com/shortform-blocker/shortform-blocker",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "tabs",
+    "alarms",
+    "notifications",
+    "webNavigation",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.facebook.com/*",
+    "*://*.instagram.com/*",
+    "*://*.tiktok.com/*",
+    "*://*.reddit.com/*",
+    "*://*.snapchat.com/*",
+    "*://*.twitter.com/*",
+    "*://*.x.com/*",
+    "*://*.pinterest.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content/youtube.js"
+      ],
+      "css": [
+        "content/youtube.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.facebook.com/*"
+      ],
+      "js": [
+        "content/facebook.js"
+      ],
+      "css": [
+        "content/facebook.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.instagram.com/*"
+      ],
+      "js": [
+        "content/instagram.js"
+      ],
+      "css": [
+        "content/instagram.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.tiktok.com/*"
+      ],
+      "js": [
+        "content/tiktok.js"
+      ],
+      "css": [
+        "content/tiktok.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.reddit.com/*"
+      ],
+      "js": [
+        "content/reddit.js"
+      ],
+      "css": [
+        "content/reddit.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.snapchat.com/*"
+      ],
+      "js": [
+        "content/snapchat.js"
+      ],
+      "css": [
+        "content/snapchat.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.twitter.com/*",
+        "*://*.x.com/*"
+      ],
+      "js": [
+        "content/twitter.js"
+      ],
+      "css": [
+        "content/twitter.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    },
+    {
+      "matches": [
+        "*://*.pinterest.com/*"
+      ],
+      "js": [
+        "content/pinterest.js"
+      ],
+      "css": [
+        "content/pinterest.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "type": "module"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ShortForm Blocker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "shortform_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html",
+        "blocked.css",
+        "blocked.js",
+        "lib/*",
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "shortform-blocker@example.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "options_ui": {
+    "page": "popup/popup.html",
+    "open_in_tab": true
+  }
+}

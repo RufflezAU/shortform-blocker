@@ -1,0 +1,2 @@
+/* TikTok is entirely short-form; CSS fallback hides feed */
+body { overflow: hidden !important; }

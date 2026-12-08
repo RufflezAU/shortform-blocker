@@ -1,0 +1,26 @@
+/* Hide Shorts shelves and entries early, before JS runs */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer,
+ytd-shorts,
+ytd-reel-item-renderer,
+ytm-shorts-lockup-view-model,
+ytm-shorts-lockup-view-model-v2 {
+  display: none !important;
+}
+
+/* guide entries pointing to shorts */
+ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]) {
+  display: none !important;
+}
+
+/* any rich item containing a shorts link */
+ytd-rich-item-renderer:has(a[href^="/shorts"]) {
+  display: none !important;
+}
+
+/* chip/tab for shorts */
+tp-yt-paper-tab:has(a[href="/shorts"]),
+yt-tab-shape:has(a[href="/shorts"]) {
+  display: none !important;
+}

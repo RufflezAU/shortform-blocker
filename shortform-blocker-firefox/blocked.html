@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blocked — ShortForm Blocker</title>
+<link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="shield">
+        <svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true">
+          <path d="M32 4 L56 14 V30 C56 46 44 56 32 60 C20 56 8 46 8 30 V14 Z" fill="none" stroke="#e53935" stroke-width="3"/>
+          <path d="M22 32 L29 39 L42 24" fill="none" stroke="#e53935" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>Short-form content blocked</h1>
+      <p class="sub">You tried to open a short-form feed. This is the moment that decides your night.</p>
+
+      <div class="meta">
+        <div><span class="label">Site</span><span id="site">—</span></div>
+        <div><span class="label">Type</span><span id="kind">—</span></div>
+        <div><span class="label">Blocked today</span><span id="today">0</span></div>
+        <div><span class="label">Total blocked</span><span id="total">0</span></div>
+      </div>
+
+      <div class="quote" id="quote">"Discipline is choosing between what you want now and what you want most."</div>
+
+      <div class="actions">
+        <button id="goBack" class="btn primary">Go back to work</button>
+        <button id="allowOnce" class="btn ghost">Allow once (5 min)</button>
+      </div>
+
+      <div id="friction" class="friction hidden">
+        <p>To unlock for 5 minutes, type exactly: <code id="phrase"></code></p>
+        <input id="typed" type="text" autocomplete="off" spellcheck="false" placeholder="Type the phrase…">
+        <button id="unlock" class="btn danger" disabled>Unlock</button>
+        <p class="hint">Friction on purpose. Make it count.</p>
+      </div>
+
+      <div class="footer">
+        <a id="settings" href="#">Open settings</a>
+        <span>·</span>
+        <a id="disable" href="#">Disable blocker (not recommended)</a>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="blocked.js"></script>
+</body>
+</html>

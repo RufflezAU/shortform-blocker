@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ShortForm Blocker</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">
+        <svg viewBox="0 0 64 64" width="28" height="28"><path d="M32 4 L56 14 V30 C56 46 44 56 32 60 C20 56 8 46 8 30 V14 Z" fill="none" stroke="#e53935" stroke-width="4"/><path d="M22 32 L29 39 L42 24" fill="none" stroke="#e53935" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h1>ShortForm Blocker</h1>
+          <p class="tag">Reclaim your nights</p>
+        </div>
+      </div>
+      <label class="switch master">
+        <input type="checkbox" id="masterToggle">
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><div class="num" id="statToday">0</div><div class="lbl">Blocked today</div></div>
+      <div class="stat"><div class="num" id="statTotal">0</div><div class="lbl">Total blocked</div></div>
+      <button id="resetStats" class="link">Reset stats</button>
+    </section>
+
+    <section class="card">
+      <h2>Platforms</h2>
+      <div id="platforms"></div>
+    </section>
+
+    <section class="card">
+      <h2>Behavior</h2>
+      <div class="row">
+        <div>
+          <div class="label">Hide shelves & tabs</div>
+          <div class="hint">Remove Shorts/Reels sections from feeds</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="hideShelves"><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div>
+          <div class="label">Block navigation</div>
+          <div class="hint">Stop opening short-form URLs</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="blockNavigation"><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div>
+          <div class="label">YouTube: redirect Shorts to normal player</div>
+          <div class="hint">Instead of blocking, open as regular video</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="redirectShorts"><span class="slider"></span></label>
+      </div>
+      <div class="field">
+        <label>Allow-once duration (minutes)</label>
+        <input type="number" id="allowMinutes" min="1" max="60">
+      </div>
+      <div class="field">
+        <label>Friction phrase (to unlock)</label>
+        <input type="text" id="frictionPhrase">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Focus mode</h2>
+      <div class="row">
+        <div>
+          <div class="label">Enable schedule</div>
+          <div class="hint">Auto-strict during these hours</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="focusEnabled"><span class="slider"></span></label>
+      </div>
+      <div class="row2">
+        <div class="field"><label>Start</label><input type="time" id="focusStart"></div>
+        <div class="field"><label>End</label><input type="time" id="focusEnd"></div>
+      </div>
+    </section>
+
+    <footer>
+      <span id="statusText">Active</span>
+    </footer>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

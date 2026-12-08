@@ -1,0 +1,8 @@
+/* Hide obvious reel containers early */
+a[href*="/reel/"],
+a[href*="/reels/"] {
+  /* keep links but allow JS to remove cards; soften */
+}
+div:has(> a[href*="/reel/"]) {
+  /* placeholder */
+}
