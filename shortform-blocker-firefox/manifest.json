@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "description": "Block every short-form feed \u00e2\u20ac\u201d YouTube Shorts, Facebook/Instagram Reels, TikTok, Snapchat Spotlight, Reddit short videos and more. Reclaim your nights.",
   "author": "ShortForm Blocker",
-  "homepage_url": "https://github.com/shortform-blocker/shortform-blocker",
+  "homepage_url": "https://github.com/RufflezAU/shortform-blocker",
   "permissions": [
     "storage",
     "declarativeNetRequest",

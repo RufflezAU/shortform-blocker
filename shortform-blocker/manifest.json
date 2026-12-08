@@ -3,9 +3,9 @@
   "name": "ShortForm Blocker",
   "short_name": "SFB",
   "version": "1.0.0",
-  "description": "Block every short-form feed — YouTube Shorts, Facebook/Instagram Reels, TikTok, Snapchat Spotlight, Reddit short videos and more. Reclaim your nights.",
+  "description": "Block every short-form feed \u00e2\u20ac\u201d YouTube Shorts, Facebook/Instagram Reels, TikTok, Snapchat Spotlight, Reddit short videos and more. Reclaim your nights.",
   "author": "ShortForm Blocker",
-  "homepage_url": "https://github.com/shortform-blocker/shortform-blocker",
+  "homepage_url": "https://github.com/RufflezAU/shortform-blocker",
   "permissions": [
     "storage",
     "declarativeNetRequest",
@@ -33,65 +33,114 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*.youtube.com/*"],
-      "js": ["content/youtube.js"],
-      "css": ["content/youtube.css"],
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content/youtube.js"
+      ],
+      "css": [
+        "content/youtube.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.facebook.com/*"],
-      "js": ["content/facebook.js"],
-      "css": ["content/facebook.css"],
+      "matches": [
+        "*://*.facebook.com/*"
+      ],
+      "js": [
+        "content/facebook.js"
+      ],
+      "css": [
+        "content/facebook.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.instagram.com/*"],
-      "js": ["content/instagram.js"],
-      "css": ["content/instagram.css"],
+      "matches": [
+        "*://*.instagram.com/*"
+      ],
+      "js": [
+        "content/instagram.js"
+      ],
+      "css": [
+        "content/instagram.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.tiktok.com/*"],
-      "js": ["content/tiktok.js"],
-      "css": ["content/tiktok.css"],
+      "matches": [
+        "*://*.tiktok.com/*"
+      ],
+      "js": [
+        "content/tiktok.js"
+      ],
+      "css": [
+        "content/tiktok.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.reddit.com/*"],
-      "js": ["content/reddit.js"],
-      "css": ["content/reddit.css"],
+      "matches": [
+        "*://*.reddit.com/*"
+      ],
+      "js": [
+        "content/reddit.js"
+      ],
+      "css": [
+        "content/reddit.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.snapchat.com/*"],
-      "js": ["content/snapchat.js"],
-      "css": ["content/snapchat.css"],
+      "matches": [
+        "*://*.snapchat.com/*"
+      ],
+      "js": [
+        "content/snapchat.js"
+      ],
+      "css": [
+        "content/snapchat.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.twitter.com/*", "*://*.x.com/*"],
-      "js": ["content/twitter.js"],
-      "css": ["content/twitter.css"],
+      "matches": [
+        "*://*.twitter.com/*",
+        "*://*.x.com/*"
+      ],
+      "js": [
+        "content/twitter.js"
+      ],
+      "css": [
+        "content/twitter.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
     },
     {
-      "matches": ["*://*.pinterest.com/*"],
-      "js": ["content/pinterest.js"],
-      "css": ["content/pinterest.css"],
+      "matches": [
+        "*://*.pinterest.com/*"
+      ],
+      "js": [
+        "content/pinterest.js"
+      ],
+      "css": [
+        "content/pinterest.css"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "type": "module"
@@ -124,10 +173,17 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["blocked.html", "blocked.css", "blocked.js", "lib/*", "icons/*"],
-      "matches": ["<all_urls>"]
+      "resources": [
+        "blocked.html",
+        "blocked.css",
+        "blocked.js",
+        "lib/*",
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
     }
   ],
   "options_page": "popup/popup.html"
 }
-
